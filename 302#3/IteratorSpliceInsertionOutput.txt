@@ -1,0 +1,14 @@
+Bart Lisa Marge Homer Maggie 
+Maggie Homer Marge Lisa Bart 
+
+Spliced out Homer
+Bart Lisa Homer Marge Maggie 
+Maggie Marge Homer Lisa Bart 
+
+Spliced out Maggie
+Maggie Bart Lisa Homer Marge 
+Marge Homer Lisa Bart Maggie 
+
+Spliced out Marge
+Maggie Marge Bart Lisa Homer 
+Homer Lisa Bart Marge Maggie 

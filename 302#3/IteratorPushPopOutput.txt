@@ -1,0 +1,52 @@
+Spongebob popped from list 1
+list 1
+Patrick Squidward 
+Squidward Patrick 
+
+list 2
+Spongebob 
+Spongebob 
+
+Patrick popped from list 1
+list 1
+Squidward 
+Squidward 
+
+list 2
+Spongebob Patrick 
+Patrick Spongebob 
+
+Squidward popped from list 1
+list 1
+
+
+list2
+Spongebob Patrick Squidward 
+Squidward Patrick Spongebob 
+
+Spongebob popped from list 2
+list 1
+Spongebob 
+Spongebob 
+
+list 2
+Patrick Squidward 
+Squidward Patrick 
+
+Patrick popped from list 2
+list 1
+Spongebob Patrick 
+Patrick Spongebob 
+
+list 2
+Squidward 
+Squidward 
+
+Squidward popped from list 2
+list 1
+Spongebob Patrick Squidward 
+Squidward Patrick Spongebob 
+
+list2
+
+

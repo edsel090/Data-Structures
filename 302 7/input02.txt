@@ -1,0 +1,54 @@
+blue diamond
+5710
+2909
+v
+w
+45
+w
+2500.01
+e
+Y
+BLUE DIAMOND
+7895
+Y
+BLUE DIAMOND
+5710
+5555
+6587
+2909
+v
+d
+1450.56
+d
+88.23
+e
+y
+BLUE diamond
+1111
+y
+BLUE diamond
+5710
+2909
+v
+e
+y
+blue diamond
+5710
+2323
+3232
+1111
+y
+blue diamond
+5710
+y
+fort apache
+9906
+6252
+v
+w
+12
+d
+2300
+v
+e
+n
